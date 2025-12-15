@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Page</title>
+    <link rel="stylesheet" href="src/css/main.css">
+</head>
+<body>
+    <header>
+        <h1>Choose your dice</h1>
+    </header>
+
+    <main>
+        <section id="section1">
+            <button id="d4" class="roll-button" data-die="d4">D4</button>
+        </section>
+        <section id="section2">
+            <button id="d6" class="roll-button" data-die="d6">D6</button>
+        </section>
+        <section id="section3">
+            <button id="d8" class="roll-button" data-die="d8">D8</button>
+        </section>
+        <section id="section4">
+            <button id="d10" class="roll-button" data-die="d10">D10</button>
+        </section>
+        <section id="section5">
+            <button id="d12" class="roll-button" data-die="d12">D12</button>
+        </section>
+        <section id="section6">
+            <button id="d20" class="roll-button" data-die="d20">D20</button>
+        </section>
+    </main>
+
+    <div id="diceModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="diceImage" src="" alt="Dice Image">
+            <p id="diceText">You rolled a:</p>
+            <p id="diceResult"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Sample Page. All rights reserved.</p>
+    </footer>
+
+    <script src="src/js/roll.js"></script>
+</body>
+</html>
